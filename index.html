@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,26 +5,17 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>🐾 Flatacuties 🐾</h1>
-  <div id="container">
-    <div id="animal-list"></div>
-    <div id="animal-details">
-      <h2 id="animal-name"></h2>
-      <img id="animal-image" src="" alt="Animal" />
-      <p>Votes: <span id="animal-votes">0</span></p>
-      <button id="vote-btn">Vote</button>
-      <button id="reset-btn">Reset</button>
-    </div>
+  <h1>Vote for the Cutest Animal!</h1>
+  <ul id="animal-list"></ul>
+
+  <div id="animal-details">
+    <h2 id="animal-name"></h2>
+    <img id="animal-image" src="" alt="">
+    <p>Votes: <span id="animal-votes">0</span></p>
+    <button id="vote-btn">Vote</button>
+    <button id="reset-btn">Reset</button>
   </div>
 
-  <form id="add-animal-form">
-    <h3>Add New Animal</h3>
-    <input type="text" id="new-name" placeholder="Name" required />
-    <input type="url" id="new-image" placeholder="Image URL" required />
-    <button type="submit">Add Animal</button>
-  </form>
-
-  <script src="app.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
-
